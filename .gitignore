@@ -1,0 +1,12 @@
+data/
+reports/
+.venv/
+.wazuh-venv/
+__pycache__/
+*.key
+*.pem
+docker/**/wazuh_indexer_ssl_certs/
+iso-wiki/sources/mitre/*.json
+iso-wiki/sources/kev/*.json
+iso-wiki/sources/cis-mapping/*.xlsx
+iso-wiki/wiki/proximos-pasos.txt
